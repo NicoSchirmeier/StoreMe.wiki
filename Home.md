@@ -1,5 +1,7 @@
 # Welcome to the StoreMe wiki!
 
+![Logo](https://github.com/NicoSchirmeier/StoreMe/blob/master/docs/StoreMeLogoFinal.png)
+
 ## Übersicht über die Applikation
 
 Die Applikation dient der Planung und Inventur von Haushalten. Verbrauchsgüter und
