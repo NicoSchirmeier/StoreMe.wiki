@@ -1,6 +1,7 @@
 Welcome to the StoreMe wiki!
 
 **Übersicht über die Applikation**
+
 Die Applikation dient der Planung und Inventur von Haushalten. Verbrauchsgüter und
 andere Gegenstände können nach Belieben in Form von Items hinzugefügt und verwaltet
 werden. Die Items werden in sogenannten Containern organisiert. Beim Erstellen eines
@@ -30,6 +31,7 @@ importiert oder als Import angeboten. Danach sollte die Main Methode ausgeführt
 können.
 
 **Technischer Überblick**
+
 - OpenJDK 18
 - Dient als Basissprache und eignete sich besonders aufgrund von
 Vorerfahrung im Projektteam.
