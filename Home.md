@@ -15,7 +15,7 @@ werden die entsprechenden Items in der Übersicht angezeigt. Die Elemente (auße
 Templates) können jederzeit aufgerufen und geändert/gelöscht werden. Alle Aktionen
 werden bei Bestätigung direkt in den entsprechenden Json-Dateien gespeichert.
 
-**Wie startet man die Applikation? **
+**Wie startet man die Applikation?**
 Die Applikation kann über die jar Releases in GitHub heruntergeladen werden.
 (https://github.com/NicoSchirmeier/StoreMe/releases/tag/JarReleases)
 Die StoreMe.jar kann über die Konsole ausgeführt werden.
