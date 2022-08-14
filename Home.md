@@ -18,7 +18,7 @@ werden bei Bestätigung direkt in den entsprechenden Json-Dateien gespeichert.
 
 ## Wie startet man die Applikation?
 
-Die Applikation kann über die jar Releases in GitHub [heruntergeladen]((https://github.com/NicoSchirmeier/StoreMe/releases/tag/JarReleases)) werden.
+Die Applikation kann über die jar Releases in GitHub [heruntergeladen](https://github.com/NicoSchirmeier/StoreMe/releases/tag/JarReleases) werden.
 
 Die StoreMe.jar kann über die Konsole ausgeführt werden.
 Das Projekt benötigt Java 18 oder neuer.
