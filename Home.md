@@ -1,6 +1,6 @@
-Welcome to the StoreMe wiki!
+# Welcome to the StoreMe wiki!
 
-**Übersicht über die Applikation**
+## Übersicht über die Applikation
 
 Die Applikation dient der Planung und Inventur von Haushalten. Verbrauchsgüter und
 andere Gegenstände können nach Belieben in Form von Items hinzugefügt und verwaltet
@@ -16,9 +16,10 @@ werden die entsprechenden Items in der Übersicht angezeigt. Die Elemente (auße
 Templates) können jederzeit aufgerufen und geändert/gelöscht werden. Alle Aktionen
 werden bei Bestätigung direkt in den entsprechenden Json-Dateien gespeichert.
 
-**Wie startet man die Applikation?**
+## Wie startet man die Applikation?
 
 Die Applikation kann über die jar Releases in GitHub heruntergeladen werden.
+
 (https://github.com/NicoSchirmeier/StoreMe/releases/tag/JarReleases)
 Die StoreMe.jar kann über die Konsole ausgeführt werden.
 Das Projekt benötigt Java 18 oder neuer.
@@ -30,7 +31,7 @@ Projektordner unter plugins. Alles andere wird typischerweise durch IntelliJ aut
 importiert oder als Import angeboten. Danach sollte die Main Methode ausgeführt werden
 können.
 
-**Technischer Überblick**
+## Technischer Überblick
 
 - OpenJDK 18
 - Dient als Basissprache und eignete sich besonders aufgrund von
