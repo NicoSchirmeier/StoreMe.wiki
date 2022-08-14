@@ -33,12 +33,12 @@ können.
 ## Technischer Überblick
 
 - OpenJDK 18
-- Dient als Basissprache und eignete sich besonders aufgrund von
-Vorerfahrung im Projektteam.
+  1. Dient als Basissprache und eignete sich besonders aufgrund von
+     Vorerfahrung im Projektteam.
 - Jackson für JSON Handling
-- Wurde als alternative zu Gson gewählt, da Jackson ein Modul zur (De-)
-Serialisierung der Java Klasse LocalDate beinhaltet (Gson besitzt diese
-funktion nativ nicht). Es wurden keine weiteren Alternativen betrachtet.
+  1. Wurde als alternative zu Gson gewählt, da Jackson ein Modul zur (De-)
+     Serialisierung der Java Klasse LocalDate beinhaltet (Gson besitzt diese
+     funktion nativ nicht). Es wurden keine weiteren Alternativen betrachtet.
 - Jupiter für JUnit Testing
-- Wurde ebenfalls auf Grund von Vorerfahrung eingesetzt. Jupiter besitzt
-außerdem eine native Unterstützung durch IntelliJ.
+  1. Wurde ebenfalls auf Grund von Vorerfahrung eingesetzt. Jupiter besitzt
+     außerdem eine native Unterstützung durch IntelliJ.
