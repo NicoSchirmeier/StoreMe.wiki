@@ -1,0 +1,1 @@
+Erstellt für eine Klausur im Rahmen eines Bachelorstudiums 
